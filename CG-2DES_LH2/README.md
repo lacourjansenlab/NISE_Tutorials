@@ -6,7 +6,7 @@ Here are the tutorials for the CG_2DES calculation with the LH2 system as an exa
 4.  Now, you can run the MC-FRET calculation to generate the rate matrix by submitting the submit_mcfret.sh file, which will generate the thermal corrected rate matrix without the thermal corrected matrix. You can choose which you want. You need to note that the rate matrix name for the CG-2DES calculation is "RateMatrix.dat." you need to make sure the name is correct for the next calculation.
 5. Finally, you can just submit the job and run the calculation for CG-2DES calculations by submitting the submit_CG2DES.sh file.
 
-## CG F-2DES
+#### CG F-2DES
 Before running a F-2DES calculation on NISE, you'd need to have files containing
 * your excitation energy transfer matrix (e.g. from MCFRET): _RateMatrix.dat_
 * the transition dipole moments in binary: _Dipole.bin_
